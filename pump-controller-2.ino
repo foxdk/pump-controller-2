@@ -11,6 +11,7 @@
 #include "wifi-controller.h"
 #include "logger.h"
 #include "pump-control.h"
+#include "temp-probes.h"
 #include "command-line.h"
 
 const int PUMP_CTRL_WATCHDOG_TIMEOUT = 10 * 1000;  // 10 seconds without feeding watchdog = reboot
@@ -37,6 +38,7 @@ void setup() {
   setupWatchdogTimer();
   initializeLog();
   setupPumpControl();
+  setupTemperatureProbes();
   setupHeartbeatLed();
   setupFlowCounter();
   setupWiFi();

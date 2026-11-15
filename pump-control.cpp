@@ -7,6 +7,7 @@
 #include "pump-control.h"
 #include "pc-constants.h"
 #include "logger.h"
+#include "temp-probes.h"
 
 const int pumpRelayPin = D4;
 
@@ -28,6 +29,7 @@ void stopPump(bool enableLogging) {
   pumpStopMillis = millis();
   pumpIsOn = false;
   if (enableLogging) {
+    readTemperatures();
     logPrintln("Pump off");
   }
 }
