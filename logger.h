@@ -12,6 +12,7 @@
 void initializeLog();
 void logPrintln(const char *s);
 void logFlowln(unsigned long duration);
+void logTemperatures(float inputInFahrenheit, float outputInFahrenheit);
 const char *getProgramNameAndVersion();
 void sendToWebServer(WebServer &server);
 

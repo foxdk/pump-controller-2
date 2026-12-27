@@ -6,12 +6,8 @@
 #ifndef TempProbes_h
 #define TempProbes_h
 
-typedef struct {
-    float probeInF;
-    float probeOutF;
-} Temperatures;
-
-void setupTemperatureProbes() {
-Temperatures readTemperatures();
+void setupTemperatureProbes();
+void initiateTemperatureLoggingSequence();
+void handleTemperatureProbes();
 
 #endif  // TempProbes_h

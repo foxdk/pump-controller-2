@@ -93,8 +93,14 @@ void logFlowln(unsigned long duration) {
   logPrintln(buf);
 }
 
+void logTemperatures(float inputInFahrenheit, float outputInFahrenheit) {
+  char buf[MAX_MESSAGE_SIZE + 1];
+  snprintf(buf, sizeof(buf), "inputTemp: %.0f F, outputTemp: %.0f F", inputInFahrenheit, outputInFahrenheit);
+  logPrintln(buf);
+}
+
 const char *getProgramNameAndVersion() {
-  return "Pump Controller v 2.1.7";
+  return "Pump Controller v 2.2.0";
 }
 
 void sendHowLongRunning(WebServer &server) {

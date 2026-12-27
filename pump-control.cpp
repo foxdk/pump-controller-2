@@ -29,8 +29,8 @@ void stopPump(bool enableLogging) {
   pumpStopMillis = millis();
   pumpIsOn = false;
   if (enableLogging) {
-    readTemperatures();
     logPrintln("Pump off");
+    initiateTemperatureLoggingSequence();
   }
 }
 

@@ -50,6 +50,7 @@ void loop() {
   handleHeartbeatLed();
   handleFlowCounter();
   handlePumpControl();
+  handleTemperatureProbes();
   handleWebClient();
   handleCommandLine();
 }
